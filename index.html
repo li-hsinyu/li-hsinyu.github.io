@@ -114,9 +114,17 @@
 
         .tags {
             display: flex;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
             gap: 7px;
             margin-top: 13px;
+            max-width: 100%;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .tags::-webkit-scrollbar {
+            display: none;
         }
 
         .tags span {
@@ -127,6 +135,8 @@
             font-size: 11px;
             border-radius: 4px;
             font-weight: 500;
+            flex-shrink: 0;
+            white-space: nowrap;
         }
 
         section {
