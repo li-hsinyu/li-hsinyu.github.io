@@ -59,13 +59,14 @@
             max-width: 940px;
             margin: 30px auto;
             padding: 30px 34px;
+            overflow-x: hidden;
             background-color: #ffffff;
             box-shadow: 0 8px 30px rgba(28, 52, 64, 0.06);
         }
 
         .profile {
             display: grid;
-            grid-template-columns: 112px 1fr;
+            grid-template-columns: 112px minmax(0, 1fr);
             gap: 24px;
             align-items: center;
             padding: 0 0 25px;
@@ -95,10 +96,15 @@
             font-weight: 600;
         }
 
+        .intro {
+            min-width: 0;
+        }
+
         .intro p {
             font-size: 12px;
             margin: 2px 0;
             color: #53616e;
+            overflow-wrap: anywhere;
         }
 
         .intro b {
@@ -108,16 +114,9 @@
 
         .tags {
             display: flex;
-            flex-wrap: nowrap;
+            flex-wrap: wrap;
             gap: 7px;
             margin-top: 13px;
-            overflow-x: auto;
-            scrollbar-width: none;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        .tags::-webkit-scrollbar {
-            display: none;
         }
 
         .tags span {
@@ -128,8 +127,6 @@
             font-size: 11px;
             border-radius: 4px;
             font-weight: 500;
-            flex-shrink: 0;
-            white-space: nowrap;
         }
 
         section {
@@ -304,7 +301,7 @@
             }
 
             .profile {
-                grid-template-columns: 82px 1fr;
+                grid-template-columns: 82px minmax(0, 1fr);
                 gap: 14px;
             }
 
@@ -335,7 +332,7 @@
 
 <main class="wrap">
     <div class="profile">
-        <img class="avatar" src="https://github.com/li-hsinyu.png" alt="李心愉個人照片">
+        <img class="avatar" src="https://github.com/cyrrxin7.png" alt="李心愉個人照片">
         <div class="intro">
             <h1>李心愉 <span>(Hsin-Yu Li)</span></h1>
             <p><b>系所：</b>國立臺北大學 數位行銷學士學位學程（預計 2027 畢業）</p>
