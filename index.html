@@ -108,9 +108,16 @@
 
         .tags {
             display: flex;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
             gap: 7px;
             margin-top: 13px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .tags::-webkit-scrollbar {
+            display: none;
         }
 
         .tags span {
@@ -121,6 +128,8 @@
             font-size: 11px;
             border-radius: 4px;
             font-weight: 500;
+            flex-shrink: 0;
+            white-space: nowrap;
         }
 
         section {
@@ -326,7 +335,7 @@
 
 <main class="wrap">
     <div class="profile">
-        <img class="avatar" src="https://github.com/cyrrxin7.png" alt="李心愉個人照片">
+        <img class="avatar" src="https://github.com/li-hsinyu.png" alt="李心愉個人照片">
         <div class="intro">
             <h1>李心愉 <span>(Hsin-Yu Li)</span></h1>
             <p><b>系所：</b>國立臺北大學 數位行銷學士學位學程（預計 2027 畢業）</p>
