@@ -114,17 +114,9 @@
 
         .tags {
             display: flex;
-            flex-wrap: nowrap;
+            flex-wrap: wrap;
             gap: 7px;
             margin-top: 13px;
-            max-width: 100%;
-            overflow-x: auto;
-            scrollbar-width: none;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        .tags::-webkit-scrollbar {
-            display: none;
         }
 
         .tags span {
@@ -135,8 +127,6 @@
             font-size: 11px;
             border-radius: 4px;
             font-weight: 500;
-            flex-shrink: 0;
-            white-space: nowrap;
         }
 
         section {
@@ -307,29 +297,17 @@
         @media (max-width: 650px) {
             .wrap {
                 margin: 0;
-                padding: 22px 12px;
+                padding: 22px 17px;
             }
 
             .profile {
-                grid-template-columns: 1fr;
-                gap: 12px;
+                grid-template-columns: 82px minmax(0, 1fr);
+                gap: 14px;
             }
 
             .avatar {
                 width: 80px;
                 height: 108px;
-                margin: 0 auto;
-            }
-
-            .tags {
-                flex-wrap: nowrap;
-                overflow-x: visible;
-                gap: 4px;
-            }
-
-            .tags span {
-                font-size: 9px;
-                padding: 3px 5px;
             }
 
             .intro h1 {
